@@ -1,0 +1,5 @@
+# iLand Roots demo host — preview only, never index
+User-agent: *
+Disallow: /
+Host: iland-roots-demo.up.railway.app
+Sitemap: https://iland-roots-demo.up.railway.app/sitemap.xml
