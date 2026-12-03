@@ -91,21 +91,19 @@ function serveStatic(req, res) {
   if (urlPath.endsWith("/")) file = path.join(PUB, urlPath.slice(0, -1) + ".html");
   else if (!path.extname(file)) file = file + ".html";
   if (!file.startsWith(PUB)) { res.writeHead(403); return res.end("forbidden"); }
+  const serve404 = () => {
+    fs.readFile(path.join(PUB, "404.html"), (e4, d4) => {
+      res.writeHead(404, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache", "X-Robots-Tag": "noindex, nofollow" });
+      res.end(e4 ? "Not found" : d4);
+    });
+  };
   fs.readFile(file, (err, data) => {
     if (err) {
       if (urlPath === "/") file = path.join(PUB, "404.html");
-      else {
-        const clean = (req.url || "/").split("?")[0];
-        const back = encodeURIComponent(clean.length > 200 ? "/" : clean);
-        res.writeHead(302, { Location: `/404?r=${back}` }); return res.end();
-      }
+      else return serve404();
     }
     fs.stat(file, (stErr, st) => {
-      if (stErr || !st.isFile()) {
-        const clean = (req.url || "/").split("?")[0];
-        const back = encodeURIComponent(clean.length > 200 ? "/" : clean);
-        res.writeHead(302, { Location: `/404?r=${back}` }); return res.end();
-      }
+      if (stErr || !st.isFile()) return serve404();
       const etag = `"${st.mtimeMs.toString(16)}-${st.size.toString(16)}"`;
       const mime = path.extname(file) === ".html" ? "text/html; charset=utf-8" : (ASSETS[path.extname(file)] || "application/octet-stream");
       const headers = { "Content-Type": mime, "Cache-Control": "no-cache", "X-Robots-Tag": "noindex, nofollow", "Content-Length": st.size };
