@@ -1,0 +1,55 @@
+{
+ "slug": "iland-roots",
+ "biz": "iLand Roots",
+ "matched_name": "iLand Roots",
+ "matched_addr": "19289 Burnham Ave, Lansing, IL 60438",
+ "fid": "0x8811e1001ee6307d:0xb5ed8cb7207939bd",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:18:58-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 189676,
+   "w": 900,
+   "h": 675,
+   "sha256": "8df0e5dc2bfec99a"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 134708,
+   "w": 900,
+   "h": 675,
+   "sha256": "24b57edc0234db60"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 207815,
+   "w": 900,
+   "h": 675,
+   "sha256": "c0cd4996ec50881f"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 215133,
+   "w": 900,
+   "h": 675,
+   "sha256": "907d913616c3a458"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 138669,
+   "w": 900,
+   "h": 675,
+   "sha256": "e5566bb4f9232191"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 189016,
+   "w": 900,
+   "h": 675,
+   "sha256": "bce90ebeb2629c69"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
