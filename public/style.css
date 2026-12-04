@@ -40,6 +40,7 @@ header.site{background:var(--smoke-deep);color:var(--cream);border-bottom:3px so
 .btn.ghost{border:1.5px solid rgba(246,239,224,.5);color:var(--cream);background:transparent}
 .btn.ghost:hover{border-color:var(--gold-2);color:var(--gold-2)}
 .on-light .btn.ghost,.band.light .btn.ghost,.band.paper .btn.ghost{border-color:var(--bark);color:var(--bark)}
+.on-light .btn.ghost:hover,.band.light .btn.ghost:hover,.band.paper .btn.ghost:hover{border-color:var(--bark);color:var(--bark)}
 .btn.chip{padding:9px 18px;font-size:13.5px;background:var(--pepper);color:var(--cream)}
 .btn.chip:hover{background:var(--pepper-2)}
 
